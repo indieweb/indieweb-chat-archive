@@ -1,0 +1,1 @@
+2026-12-01 01:05:49.257200 {"type":"join","timestamp":1796087149.2571936,"network":"irc","server":"freenode","channel":{"uid":"#microformats","name":"#microformats"},"author":{"uid":"barnaby","nickname":"barnaby","username":"~Thunderbi","name":null,"photo":null,"url":null,"tz":null,"host":"2a02:8388:6ac2:f780:c778:ffdc:9ca3:4aba"},"content":null,"modes":[]}
