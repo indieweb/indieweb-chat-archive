@@ -1,0 +1,1 @@
+2026-12-02 03:47:31.421300 {"type":"join","timestamp":1796183251.421341,"network":"irc","server":"freenode","channel":{"uid":"#indieweb-wordpress","name":"#indieweb-wordpress"},"author":{"uid":"rMdes-bnc4","nickname":"rMdes-bnc4","username":"~rick","name":null,"photo":null,"url":null,"tz":null,"host":"user\/rMdes"},"content":null,"modes":[]}
