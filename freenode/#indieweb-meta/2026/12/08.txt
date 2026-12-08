@@ -1,0 +1,1 @@
+2026-12-08 00:01:30.236900 {"type":"join","timestamp":1796688090.2368782,"network":"irc","server":"freenode","channel":{"uid":"#indieweb-meta","name":"#indieweb-meta"},"author":{"uid":"redshuffle","nickname":"redshuffle","username":"~quassel","name":"Quassel IRC User","photo":null,"url":null,"tz":null,"host":"user\/redshuffle"},"content":null,"modes":[]}
