@@ -1,0 +1,1 @@
+2026-12-10 00:23:26.296100 {"type":"join","timestamp":1796862206.2960951,"network":"irc","server":"freenode","channel":{"uid":"#indieweb-meta","name":"#indieweb-meta"},"author":{"uid":"JoshuaMorris","nickname":"JoshuaMorris","username":"~joshua","name":"Joshua","photo":null,"url":null,"tz":null,"host":"user\/JoshuaMorris"},"content":null,"modes":[]}
