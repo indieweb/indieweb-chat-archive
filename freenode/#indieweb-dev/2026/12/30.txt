@@ -1,0 +1,1 @@
+2026-12-30 00:04:44.526700 {"type":"join","timestamp":1798589084.5267434,"network":"irc","server":"freenode","channel":{"uid":"#indieweb-dev","name":"#indieweb-dev"},"author":{"uid":"sivoais","nickname":"sivoais","username":"~zaki","name":"Zaki Mughal (enetdown.org)","photo":null,"url":null,"tz":null,"host":"199.19.225.239"},"content":null,"modes":[]}
