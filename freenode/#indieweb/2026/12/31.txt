@@ -1,0 +1,1 @@
+2026-12-31 00:24:17.203100 {"type":"join","timestamp":1798676657.2031405,"network":"irc","server":"freenode","channel":{"uid":"#indieweb","name":"#indieweb"},"author":{"uid":"BigShip3","nickname":"BigShip3","username":"~BigShip","name":null,"photo":null,"url":null,"tz":"US\/Pacific","host":"user\/bigship"},"content":null,"modes":[]}
